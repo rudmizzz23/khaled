@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Instagram</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, sans-serif;
+    }
+
+    body{
+      background:#fafafa;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      height:100vh;
+    }
+
+    .container{
+      width:350px;
+    }
+
+    .login-box{
+      background:white;
+      border:1px solid #dbdbdb;
+      padding:40px;
+      text-align:center;
+    }
+
+    .logo{
+      font-size:38px;
+      font-weight:bold;
+      margin-bottom:30px;
+      font-family:cursive;
+    }
+
+    input{
+      width:100%;
+      padding:12px;
+      margin-top:10px;
+      border:1px solid #dbdbdb;
+      border-radius:4px;
+      background:#fafafa;
+    }
+
+    button{
+      width:100%;
+      padding:12px;
+      margin-top:15px;
+      background:#0095f6;
+      color:white;
+      border:none;
+      border-radius:8px;
+      font-weight:bold;
+      cursor:pointer;
+    }
+
+    .demo-text{
+      color:red;
+      font-size:13px;
+      margin-top:15px;
+    }
+
+    .message{
+      margin-top:15px;
+      color:green;
+      font-size:14px;
+      display:none;
+    }
+
+    .footer{
+      margin-top:15px;
+      background:white;
+      border:1px solid #dbdbdb;
+      padding:20px;
+      text-align:center;
+      font-size:14px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+
+    <div class="login-box">
+
+      <div class="logo">
+        Instagram
+      </div>
+
+      <input type="text" placeholder="Phone number, username, or email">
+
+      <input type="password" placeholder="Password">
+
+      <button onclick="window.location.href='dashboard.html'">
+        Log In
+      </button>
+
+      <p class="demo-text">
+        Educational Demo Only — No data is collected.
+      </p>
+
+      <p class="message" id="msg">
+        Demo login clicked successfully ✔
+      </p>
+
+    </div>
+
+  </div>
+
+  <script>
+    function showMessage(){
+      document.getElementById("msg").style.display = "block";
+    }
+  </script>
+
+</body>
+</html>
